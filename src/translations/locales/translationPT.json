@@ -1,0 +1,237 @@
+{
+  "yes": "Sim",
+  "no": "Não",
+  "save": "Salvar",
+  "actions": "Ações",
+  "select": "Selecionar",
+  "no-results": "Não há resultados",
+  "cancel": "Cancelar",
+  "submit": "Confirme",
+  "general-error": "Um erro ocorreu",
+  "polish": "Polski",
+  "english": "English",
+  "spanish": "Español",
+  "portugese": "Português",
+  "logout": "Encerrar sessão",
+  "email": "E-mail",
+  "password": "Senha",
+  "repeat-password": "Repita a senha",
+  "of": "de",
+  "version": "Versão:",
+  "nav": {
+    "streams": "Transmissões",
+    "users": "Usuários",
+    "settings": "Configurações"
+  },
+  "login-view": {
+    "login": "início de sessão",
+    "password-helper": "Mínimo de 8 caracteres, incluindo dígitos e letras maiúsculas",
+    "terms-of-use": "Termos de uso © Noctuai",
+    "request-demo": "Solicitar um demo"
+  },
+  "change-password": {
+    "header": "Mudar senha",
+    "set-new-password": "Definir nova senha para sua conta.",
+    "new-password": "Nova Senha"
+  },
+  "licenses": {
+    "license-expired": "Sua licença expirou",
+    "license-exp-date": "Sua licença expirará:"
+  },
+  "streams": {
+    "add": "Adicionar transmissão",
+    "video-wall": "Criar video wall a partir dos transmissãos selecionados",
+    "open-video-wall": "Abrir video wall",
+    "video-wall-max": "Máx de 12 itens",
+    "stream-name": "Nome da transmissão",
+    "stream-url": "URL da transmissão",
+    "stream-status": "Status da transmissão",
+    "stream-username": "Nome de usuário",
+    "stream-password": "Senha da transmissão",
+    "enable-analytics": "Ativar análises para transmissão",
+    "new-password": "Nova Senha",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "connecting": "Conectando",
+    "stream-delete-confirm": "Tem certeza que deseja deletar transmissão <i>{{streamName}}</i>?",
+    "edit": "Editar transmissão",
+    "delete": "Deletar transmissão",
+    "preview": "Visualização",
+    "change-password": "Mudar senha",
+    "delete-password": "Deletar senha",
+    "no-analytics": "Falta de análises",
+    "add-analytics": "Adicionar / remover análises",
+    "stream-zone": "Zona da monitorização",
+    "no-zone": "Sem zona"
+  },
+  "stream-details": {
+    "preview": "Visualização",
+    "settings": "Configurações"
+  },
+  "stream-preview": {
+    "no-preview": "Sem visualização disponível",
+    "refresh-interval": "Intervalo de atualização",
+    "fire": {
+      "fire-detected": "Fogo detectado",
+      "smoke-detected": "Fumaça detectada",
+      "fire-not-detected": "Fogo não detectado",
+      "smoke-not-detected": "Fumaça não detectada"
+    },
+    "fall": {
+      "fall-detected": "Queda detectada",
+      "fall-not-detected": "Queda não detectada"
+    },
+    "ppe": {
+      "missing-vests": "Coletes ausentes",
+      "missing-helmets": "Capacetes ausentes"
+    },
+    "flare": {
+      "zones-total": "Zonas monitoradas",
+      "zones-with-flare": "Zonas com chama",
+      "zones-with-smoke": "Zonas com fumaça"
+    },
+    "intruder": {
+      "intrusion-detected": "Intrusão detectada",
+      "intrusion-not-detected": "Intrusão não detectada",
+      "people-in-frame": "Pessoas no quadro"
+    }
+  },
+  "stream-settings": {
+    "thresholds": "Limites de análise",
+    "change-thresholds": "Mudança de limites",
+    "change-analytics-thresholds": "Mudança de limites de análise",
+    "change-thresholds-for": "Nome da transmissão: <i>{{streamName}}</i>",
+    "event-timers": "Cronômetros de eventos",
+    "delay": "Tempo de atraso (segundos)",
+    "cooldown": "Tempo de cooldown (segundos)",
+    "exclusion-zones-intro": "Clique na visualização da câmera para começar a desenhar zonas de exclusão. Você pode especificar até 10 zonas de exclusão, até 14 vértices cada.",
+    "inclusion-zones-intro": "<strong>A zona de inclusão cobre toda a visualização por padrão.</strong> Você pode começar a desenhar zonas de inclusão personalizadas clicando na pré-visualização da câmera. Você pode especificar até 10 zonas de inclusão, com até 14 vértices cada uma.",
+    "monitoring-zone-intro": "A zona de monitorização cobre toda a visualização por padrão. Você pode redimensionar e mover esta zona para monitorar uma área específica dentro da visão da câmera.",
+    "monitoring-zones-intro": "A zona de monitorização cobre toda a visualização por padrão. Clique na pré-visualização da câmara para adicionar até 5 zonas de monitorização personalizadas que não podem sobrepor-se.",
+    "exclusion-zone-options": "Opções de zonas de exclusão:",
+    "inclusion-zone-options": "Opções da zonas de inclusão:",
+    "monitoring-zone-options": "Opções de zonas de monitorização:",
+    "remove-all": "Deletar todas",
+    "remove-selected": "Deletar selecionadas",
+    "draw": "Desenhar",
+    "select": "Selecionar",
+    "send-test-events": "Testar a configuração",
+    "alarming-mode-settings": "Configurações do modo de alarme",
+    "reporting-mode-settings": "Configurações do modo de relatório",
+    "time-frame": "Prazo analisado (minutos)",
+    "reporting-interval": "Intervalo de relatórios (minutos)",
+    "event-occurrence-time": "Tempo de ocorrência do evento cumulativo (%)",
+    "enable-reporting": "Ativar modo de relatório",
+    "enable-alarming": "Ativar modo de alarme",
+    "alarming-mode-description": "Neste modo, você será notificado sobre eventos assim que ocorrerem (levando em consideração o tempo de atraso e o tempo de cooldown).",
+    "reporting-mode-description": "No modo de relatório, você receberá relatórios em intervalos de tempo definidos.",
+    "delay-description": "Tempo desde a detecção do primeiro evento até sua confirmação e envio de um alarme.",
+    "cooldown-description": "Intervalo de tempo entre os alarmes relacionados ao mesmo evento.",
+    "time-frame-description": "Intervalo de tempo a partir do qual os dados serão incluídos no relatório. Deve ser maior que 1 minuto e menor que 3 horas.",
+    "interval-description": "Intervalo de tempo em que você receberá relatórios. Deve ser maior que 1 minuto e menor que o intervalo de tempo analisado.",
+    "event-ocurrence-description": "A duração total do evento dentro do intervalo de tempo especificado para que seja considerado como detectado.",
+    "guest-user-info": "Os usuários da versão de demonstração não podem alterar as configurações de análise.",
+    "fire": {
+      "fire-confidence": "Confiança na detecção de fogo",
+      "smoke-confidence": "Confiança na detecção de fumaça"
+    },
+    "fall": {
+      "person-confidence": "Confiança na detecção de pessoas",
+      "fall-confidence": "Confiança na detecção de queda"
+    },
+    "ppe": {
+      "person-confidence": "Confiança na Detecção de Pessoa",
+      "helmet-confidence": "Confiança na Detecção de Capacete",
+      "vest-confidence": "Confiança na Detecção de Colete",
+      "choose-tracking-items": "Escolha os itens para rastrear",
+      "vest": "colete",
+      "helmet": "capacete"
+    },
+    "intruder": {
+      "detection-threshold": "Confiança na Detecção de Intrusão"
+    }
+  },
+  "users": {
+    "name": "Nome completo",
+    "add": "Adicionar usuário",
+    "firstName": "Nome",
+    "lastName": "Sobrenome",
+    "must-change-password": "Usuário deve alterar a senha",
+    "role": "Função",
+    "user-delete-confirm": "Tem certeza que deseja deletar usuário <i>{{userName}}</i>?",
+    "edit": "Editar usuário",
+    "delete": "Deletar usuário",
+    "reset-password": "Redefinir senha",
+    "reset-pass-for": "Redefinir senha para usuário: "
+  },
+  "video-wall": {
+    "select": "Selecionar transmissões",
+    "no-streams": "Sem transmissões com esta análise"
+  },
+  "analytics": {
+    "FallDetection": "Fall Detection",
+    "FireSmoke": "Fire Smoke",
+    "FireSmokeTunnel": "Fire Smoke Tunnel",
+    "PPE": "PPE",
+    "FlareInspection": "Flare Inspection",
+    "IntruderDetection": "Intruder Detection"
+  },
+  "validation": {
+    "required-email": "E-mail é obrigatório",
+    "invalid-email": "E-mail é inválido",
+    "required-password": "Campo obrigatório",
+    "invalid-password": "Mínimo de 8 caracteres, incluindo dígitos e letras maiúsculas",
+    "invalid-passwordRepeat": "As senhas não coincidem",
+    "required-field": "Campo obrigatório"
+  },
+  "feedback": {
+    "Stream not found": "Transmissão não existe",
+    "Stream already exists": "Transmissão já existe",
+    "No VPA Box available": "Nenhum VPA Box disponível",
+    "License expired": "Licença expirada",
+    "User not exists!": "Usuário não existe",
+    "User not authorized!": "Usuário não autorizado",
+    "Email already exists!": "Email já existe",
+    "User must change password": "Usuário deve alterar a senha",
+    "Password requirements not met!": "Requisitos de senha não foram atendidos",
+    "Password could not be same!": "A nova senha não pode ser igual à anterior",
+    "Full authentication is required to access this resource": "Não autorizado",
+    "Email is not valid!": "Email é inválido",
+    "Bad credentials": "Credenciais inválidas!",
+    "general-error": "Um erro ocorreu",
+    "stream-edit-success": "Transmissão editada com sucesso",
+    "stream-delete-success": "Transmissão deletada com sucesso",
+    "add-stream-success": "Transmissão adicionada com sucesso",
+    "add-user-success": "Usuário adicionado com sucesso",
+    "user-delete-success": "Usuário deletado com sucesso",
+    "user-edit-success": "Usuário editado com sucesso",
+    "reset-password-success": "Senha redefinida com sucesso",
+    "settings-change-success": "Configurações alteradas com sucesso",
+    "test-event-success": "Eventos de teste enviados com sucesso",
+    "enable-analytics-error": "Não é possível definir análises para transmissão",
+    "add-zone-success": "Zona adicionada com sucesso",
+    "edit-zone-success": "Zona editada com sucesso",
+    "delete-zone-success": "Zona excluída com sucesso"
+  },
+  "settings": {
+    "alarming-settings": "Configurações globais de alarmes",
+    "alarming": {
+      "video-padding-time": "Tempo de preenchimento da gravação de vídeo (segundos)",
+      "data-retention-time": "Tempo de retenção de dados (dias):",
+      "video-padding-time-desc": "Tempo antes e depois do alarme incluído na gravação de vídeo. Por exemplo, se configurado para 1 segundo, o tempo total de gravação de vídeo será de 2 segundos.",
+      "data-retention-time-desc": "Por quanto tempo os quadros e gravações de vídeo devem ser armazenados. Se a máquina ficar sem espaço em disco mais cedo, os dados mais antigos serão removidos."
+    },
+    "zone-settings": "Configurações de zonas de monitorização",
+    "zones": {
+      "add": "Adicionar zona",
+      "edit": "Editar zona",
+      "zone-name": "Nome da zona",
+      "zone-description": "Descrição da zona",
+      "delete-confirm": "Tem certeza de que deseja excluir a zona <i>{{zoneName}}</i>?",
+      "assigned-streams": "Esta zona está atribuída a transmissões:"
+    }
+  },
+  "Streams": "Transmissões",
+  "Users": "Usuários",
+  "Video Wall": "Video Wall"
+}

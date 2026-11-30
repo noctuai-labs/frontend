@@ -1,0 +1,237 @@
+{
+  "yes": "Yes",
+  "no": "No",
+  "save": "Save",
+  "actions": "Actions",
+  "select": "Select",
+  "no-results": "No results",
+  "cancel": "Cancel",
+  "submit": "Submit",
+  "general-error": "An error occurred",
+  "polish": "Polski",
+  "english": "English",
+  "spanish": "Español",
+  "portugese": "Português",
+  "logout": "Log Out",
+  "email": "E-mail",
+  "password": "Password",
+  "repeat-password": "Repeat password",
+  "of": "of",
+  "version": "Version:",
+  "nav": {
+    "streams": "Streams",
+    "users": "Users",
+    "settings": "Settings"
+  },
+  "login-view": {
+    "login": "Log in",
+    "password-helper": "Minimum 8 characters, including digits and capital letters",
+    "terms-of-use": "Terms of use © Noctuai",
+    "request-demo": "Request a demo"
+  },
+  "change-password": {
+    "header": "Change password",
+    "set-new-password": "Set new password for your account.",
+    "new-password": "New password"
+  },
+  "licenses": {
+    "license-expired": "Your license has expired",
+    "license-exp-date": "Your license will expire:"
+  },
+  "streams": {
+    "add": "Add stream",
+    "video-wall": "Create video wall from selected streams",
+    "open-video-wall": "Open video wall",
+    "video-wall-max": "Max 12 items",
+    "stream-name": "Stream name",
+    "stream-url": "Stream URL",
+    "stream-status": "Stream status",
+    "stream-username": "Stream username",
+    "stream-password": "Stream password",
+    "enable-analytics": "Enable analytics for stream",
+    "new-password": "New password",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "connecting": "Connecting",
+    "stream-delete-confirm": "Are you sure you want to delete <i>{{streamName}}</i> stream?",
+    "edit": "Edit stream",
+    "delete": "Delete stream",
+    "preview": "Stream preview",
+    "change-password": "Change password",
+    "delete-password": "Delete password",
+    "no-analytics": "No analytics",
+    "add-analytics": "Add / remove analytics",
+    "stream-zone": "Monitoring zone",
+    "no-zone": "No zone"
+  },
+  "stream-details": {
+    "preview": "Preview",
+    "settings": "Settings"
+  },
+  "stream-preview": {
+    "no-preview": "No preview",
+    "refresh-interval": "Refresh interval",
+    "fire": {
+      "fire-detected": "Fire detected",
+      "smoke-detected": "Smoke detected",
+      "fire-not-detected": "Fire not detected",
+      "smoke-not-detected": "Smoke not detected"
+    },
+    "fall": {
+      "fall-detected": "Fall detected",
+      "fall-not-detected": "Fall not detected"
+    },
+    "ppe": {
+      "missing-vests": "Missing vests",
+      "missing-helmets": "Missing helmets"
+    },
+    "flare": {
+      "zones-total": "Monitored zones",
+      "zones-with-flare": "Zones with flare",
+      "zones-with-smoke": "Zones with smoke"
+    },
+    "intruder": {
+      "intrusion-detected": "Intrusion detected",
+      "intrusion-not-detected": "Intrusion not detected",
+      "people-in-frame": "People in frame"
+    }
+  },
+  "stream-settings": {
+    "thresholds": "Analytics thresholds",
+    "change-thresholds": "Change thresholds",
+    "change-analytics-thresholds": "Change analytics thresholds",
+    "change-thresholds-for": "Stream name: <i>{{streamName}}</i>",
+    "event-timers": "Event timers",
+    "delay": "Delay Time (seconds)",
+    "cooldown": "Cooldown Time (seconds)",
+    "exclusion-zones-intro": "Click on the camera preview to start drawing exclusion zones. You can specify up to 10 exclusion zones, up to 14 vertices each.",
+    "inclusion-zones-intro": "<strong>The inclusion zone covers the whole view by default.</strong> You can start drawing custom inclusion zones by clicking on the camera preview. You can specify up to 10 inclusion zones, up to 14 vertices each.",
+    "monitoring-zone-intro": "The monitoring zone covers the whole view by default. You can resize and move this zone to monitor a specific area within the camera's view.",
+    "monitoring-zones-intro": "The monitoring zone by default covers the entire view. Click on the camera preview to add up to 5 custom monitoring zones that cannot overlap.",
+    "exclusion-zone-options": "Exclusion zone options:",
+    "inclusion-zone-options": "Inclusion zone options:",
+    "monitoring-zone-options": "Monitoring zone options:",
+    "remove-all": "Remove all",
+    "remove-selected": "Remove selected",
+    "draw": "Draw",
+    "select": "Select",
+    "send-test-events": "Send test events",
+    "alarming-mode-settings": "Alarming mode settings",
+    "reporting-mode-settings": "Reporting mode settings",
+    "time-frame": "Analysed timeframe (minutes)",
+    "reporting-interval": "Reporting interval (minutes)",
+    "event-occurrence-time": "Cumulative event occurrence time (%)",
+    "enable-reporting": "Enable reporting mode",
+    "enable-alarming": "Enable alarming mode",
+    "alarming-mode-description": "In this mode you will get notified about events as soon as they occur (taking into account delay time and cooldown time).",
+    "reporting-mode-description": "In reporting mode, you will receive reports at a set time interval.",
+    "delay-description": "Time from detecting the first event to its confirmation and sending an alarm.",
+    "cooldown-description": "Time interval between alarms concerning the same event.",
+    "time-frame-description": "Time range from which the data will be included in the report. Must be greater than 1 minute and smaller than 3 hours.",
+    "interval-description": "Time interval in which you will get reports. Must be greater than 1 minute and smaller than analysed timeframe.",
+    "event-ocurrence-description": "The total duration of the event within the specified time interval for it to be considered as detected.",
+    "guest-user-info": "Demo users cannot change analytics settings.",
+    "fire": {
+      "fire-confidence": "Fire detection confidence",
+      "smoke-confidence": "Smoke detection confidence"
+    },
+    "fall": {
+      "person-confidence": "Person Detection Confidence",
+      "fall-confidence": "Fall Detection Confidence"
+    },
+    "ppe": {
+      "person-confidence": "Person Detection Confidence",
+      "helmet-confidence": "Helmet Detection Confidence",
+      "vest-confidence": "Vest Detection Confidence",
+      "choose-tracking-items": "Choose items to track",
+      "vest": "vest",
+      "helmet": "helmet"
+    },
+    "intruder": {
+      "detection-threshold": "Intruder Detection Confidence"
+    }
+  },
+  "video-wall": {
+    "select": "Select streams",
+    "no-streams": "No streams with this analytics"
+  },
+  "users": {
+    "name": "Full name",
+    "add": "Add user",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "must-change-password": "User must change password",
+    "role": "Role",
+    "user-delete-confirm": "Are you sure you want to delete user <i>{{userName}}</i>?",
+    "edit": "Edit user",
+    "delete": "Delete user",
+    "reset-password": "Reset password",
+    "reset-pass-for": "Reset password for user: "
+  },
+  "analytics": {
+    "FallDetection": "Fall Detection",
+    "FireSmoke": "Fire Smoke",
+    "FireSmokeTunnel": "Fire Smoke Tunnel",
+    "PPE": "PPE",
+    "FlareInspection": "Flare Inspection",
+    "IntruderDetection": "Intruder Detection"
+  },
+  "validation": {
+    "required-email": "E-mail is required",
+    "invalid-email": "E-mail is invalid",
+    "required-password": "Required field",
+    "invalid-password": "Minimum 8 characters, including digits and capital letters",
+    "invalid-passwordRepeat": "Passwords do not match",
+    "required-field": "Required field"
+  },
+  "feedback": {
+    "Stream not found": "Stream not found",
+    "Stream already exists": "Stream already exists",
+    "No VPA Box available": "No VPA Box available",
+    "License expired": "License expired",
+    "User not exists!": "User does not exist",
+    "User not authorized!": "User is not authorized",
+    "Email already exists!": "Email already exists",
+    "User must change password": "User must change password",
+    "Password requirements not met!": "Password requirements are not met",
+    "Password could not be same!": "New password can't be the same as the previous one",
+    "Full authentication is required to access this resource": "Not authorized",
+    "Email is not valid!": "Email is not valid",
+    "Bad credentials": "Invalid credentials!",
+    "general-error": "An error occurred",
+    "stream-edit-success": "Stream edited successfully",
+    "stream-delete-success": "Stream deleted successfully",
+    "add-stream-success": "Stream added successfully",
+    "add-user-success": "User added successfully",
+    "user-delete-success": "User deleted successfully",
+    "user-edit-success": "User edited successfully",
+    "reset-password-success": "Password reset successfully",
+    "settings-change-success": "Settings changed successfully",
+    "test-event-success": "Test events sent successfully",
+    "enable-analytics-error": "Unable to set analytics for a stream",
+    "add-zone-success": "Zone added succesfully",
+    "edit-zone-success": "Zone edited succesfully",
+    "delete-zone-success": "Zone deleted succesfully"
+  },
+  "settings": {
+    "alarming-settings": "Global alarming settings",
+    "alarming": {
+      "video-padding-time": "Video recording padding time (seconds)",
+      "data-retention-time": "Data retention time (days):",
+      "video-padding-time-desc": "Time before and after alarm included in the video recording. For example, if set to 1s, the total video recording time will be 2s.",
+      "data-retention-time-desc": "For how much time video frames and recordings should be stored. If the machine runs out of disk space earlier, the oldest data will be removed."
+    },
+    "zone-settings": "Monitoring zones settings",
+    "zones": {
+      "add": "Add zone",
+      "edit": "Edit zone",
+      "zone-name": "Zone name",
+      "zone-description": "Zone description",
+      "delete-confirm": "Are you sure you want to delete <i>{{zoneName}}</i> zone?",
+      "assigned-streams": "This zone is assinged to streams:"
+    }
+  },
+  "Streams": "Streams",
+  "Users": "Users",
+  "Video Wall": "Video Wall"
+}

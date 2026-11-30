@@ -1,0 +1,237 @@
+{
+  "yes": "Tak",
+  "no": "Nie",
+  "save": "Zapisz",
+  "actions": "Akcje",
+  "select": "Wybierz",
+  "no-results": "Brak wyników",
+  "cancel": "Anuluj",
+  "submit": "Zatwierdź",
+  "general-error": "Wystąpił błąd",
+  "polish": "Polski",
+  "english": "English",
+  "spanish": "Español",
+  "portugese": "Português",
+  "logout": "Wyloguj",
+  "email": "E-mail",
+  "password": "Hasło",
+  "repeat-password": "Powtórz hasło",
+  "of": "z",
+  "version": "Wersja:",
+  "nav": {
+    "streams": "Streamy",
+    "users": "Użytkownicy",
+    "settings": "Ustawienia"
+  },
+  "login-view": {
+    "login": "Zaloguj",
+    "password-helper": "Min. 8 znaków, w tym cyfry i wielkie litery",
+    "terms-of-use": "Terms of use © Noctuai",
+    "request-demo": "Poproś o demo"
+  },
+  "change-password": {
+    "header": "Zmień hasło",
+    "set-new-password": "Ustaw nowe hasło do swojego konta.",
+    "new-password": "Nowe hasło"
+  },
+  "licenses": {
+    "license-expired": "Twoja licencja wygasła.",
+    "license-exp-date": "Twoja licencja wygaśnie:"
+  },
+  "streams": {
+    "add": "Dodaj stream",
+    "video-wall": "Utwórz video wall z wybranych streamów",
+    "open-video-wall": "Otwórz video wall",
+    "video-wall-max": "Max 12 elementów",
+    "stream-name": "Nazwa streamu",
+    "stream-url": "URL streamu",
+    "stream-status": "Status streamu",
+    "stream-username": "Username streamu",
+    "stream-password": "Hasło do streamu",
+    "enable-analytics": "Włącz analityki dla streamu",
+    "new-password": "Nowe hasło",
+    "connected": "Połączony",
+    "disconnected": "Nie połączony",
+    "connecting": "Łączenie",
+    "stream-delete-confirm": "Czyna pewno chcesz usunąć stream <i>{{streamName}}</i> ?",
+    "edit": "Edytuj stream",
+    "delete": "Usuń stream",
+    "preview": "Podgląd streamu",
+    "change-password": "Zmień hasło",
+    "delete-password": "Usuń hasło",
+    "no-analytics": "Brak analityk",
+    "add-analytics": "Dodaj / usuń analitykę",
+    "stream-zone": "Strefa monitoringu",
+    "no-zone": "Brak strefy"
+  },
+  "stream-details": {
+    "preview": "Podgląd",
+    "settings": "Ustawienia"
+  },
+  "stream-preview": {
+    "no-preview": "Brak podglądu",
+    "refresh-interval": "Interwał odświeżania",
+    "fire": {
+      "fire-detected": "Wykryto ogień",
+      "smoke-detected": "Wykryto dym",
+      "fire-not-detected": "Nie wykryto ognia",
+      "smoke-not-detected": "Nie wykryto dymu"
+    },
+    "fall": {
+      "fall-detected": "Wykryto upadek",
+      "fall-not-detected": "Nie wykryto upadku"
+    },
+    "ppe": {
+      "missing-vests": "Brakujące kamizelki",
+      "missing-helmets": "Brakujące kaski"
+    },
+    "flare": {
+      "zones-total": "Monitorowane strefy",
+      "zones-with-flare": "Strefy z flarą",
+      "zones-with-smoke": "Strefy z dymem"
+    },
+    "intruder": {
+      "intrusion-detected": "Wykryto naruszenie strefy",
+      "intrusion-not-detected": "Nie wykryto naruszenia strefy",
+      "people-in-frame": "Osoby w kadrze"
+    }
+  },
+  "stream-settings": {
+    "thresholds": "Progi analityki",
+    "change-thresholds": "Zmiana progów",
+    "change-analytics-thresholds": "Zmiana progów analityki",
+    "change-thresholds-for": "Nazwa streamu: <i>{{streamName}}</i>",
+    "event-timers": "Timery zdarzeń",
+    "delay": "Czas opóźnienia (sekundy)",
+    "cooldown": "Cooldown (sekundy)",
+    "exclusion-zones-intro": "Kliknij na podgląd kamery, aby rozpocząć rysowanie stref wykluczeń. Możesz określić do 10 stref wykluczeń, po maksymalnie 14 wierzchołków każda.",
+    "inclusion-zones-intro": "<strong>Strefa włączenia domyślnie obejmuje cały widok.</strong> Możesz zacząć rysować własne strefy włączenia, klikając na podgląd kamery. Możesz określić maksymalnie 10 stref włączenia, z maksymalnie 14 wierzchołkami każda.",
+    "monitoring-zone-intro": "Strefa monitorowania domyślnie obejmuje cały widok. Możesz zmieniać rozmiar i przesuwać tę strefę, aby monitorować konkretny obszar na widoku kamery.",
+    "monitoring-zones-intro": "Strefa monitoringu domyślnie obejmuje całą widok. Kliknij na podgląd kamery, aby dodać do 5 własnych stref monitoringu, które nie mogą się pokrywać.",
+    "exclusion-zone-options": "Opcje stref wykluczeń",
+    "inclusion-zone-options": "Opcje stref włączeń:",
+    "monitoring-zone-options": "Opcje stref monitoringu:",
+    "remove-all": "Usuń wszystkie",
+    "remove-selected": "Usuń zaznaczone",
+    "draw": "Rysuj",
+    "select": "Zaznacz",
+    "send-test-events": "Przetestuj konfigurację",
+    "alarming-mode-settings": "Ustawienia trybu alarmowania",
+    "reporting-mode-settings": "Ustawienia trybu raportowania",
+    "time-frame": "Analizowany okres czasu (minuty)",
+    "reporting-interval": "Interwał raportowania (minuty)",
+    "event-occurrence-time": "Łączy czas występowania zdarzenia (%)",
+    "enable-reporting": "Włącz tryb raportowania",
+    "enable-alarming": "Włącz tryb alarmowania",
+    "alarming-mode-description": "W tym trybie otrzymasz powiadomienia o zdarzeniach tak szybko jak pojawią (uwzględniając czas opóźnienia i cooldown).",
+    "reporting-mode-description": "W trybie raportowania będziesz otrzymywać raporty co określony interwał czasowy.",
+    "delay-description": "Czas od wykrycia pierwszego zdarzenia do jego potwierdzenia i wysłania alarmu.",
+    "cooldown-description": "Przedział czasowy pomiędzy alarmami dotyczącymi tego samego zdarzenia.",
+    "time-frame-description": "Przedział czasowy, z którego dane będą uwzględnione w raporcie. Musi być większy niż 1 minuta i mniejszy niż 3 godziny.",
+    "interval-description": "Przedział czasowy, w którym otrzymasz raporty. Musi być większy niż 1 minuta i mniejszy niż analizowany przedział czasowy.",
+    "event-ocurrence-description": "Długość łącznego trwania zdarzenia we wskazanym przedziale czasowym, aby zostało uznane za wykryte.",
+    "guest-user-info": "Użytkownicy wersji demo nie mogą zmieniać ustawień analityki.",
+    "fire": {
+      "fire-confidence": "Pewność wykrycia ognia",
+      "smoke-confidence": "Pewność wykrycia dymu"
+    },
+    "fall": {
+      "person-confidence": "Pewność wykrycia osób",
+      "fall-confidence": "Pewność wykrycia upadku"
+    },
+    "ppe": {
+      "person-confidence": "Pewność wykrycia osób",
+      "helmet-confidence": "Pewność wykrycia kamizelek",
+      "vest-confidence": "Pewność wykrycia kasków",
+      "choose-tracking-items": "Wybierz przedmioty do śledzenia",
+      "vest": "kamizelka",
+      "helmet": "kask"
+    },
+    "intruder": {
+      "detection-threshold": "Pewność wykrycia naruszenia strefy"
+    }
+  },
+  "users": {
+    "name": "Imię i nazwisko",
+    "add": "Dodaj użytkownika",
+    "firstName": "Imię",
+    "lastName": "Nazwisko",
+    "must-change-password": "Użytkownik musi zmienić hasło",
+    "role": "Rola",
+    "user-delete-confirm": "Czy na pewno chcesz usunąć użytkownika <i>{{userName}}</i>?",
+    "edit": "Edycja użytkownika",
+    "delete": "Usuń użytkownika",
+    "reset-password": "Reset hasła",
+    "reset-pass-for": "Resetuj hasło użytkownika: "
+  },
+  "video-wall": {
+    "select": "Wybierz streamy",
+    "no-streams": "Brak streamów z tą analityką"
+  },
+  "analytics": {
+    "FallDetection": "Fall Detection",
+    "FireSmoke": "Fire Smoke",
+    "FireSmokeTunnel": "Fire Smoke Tunnel",
+    "PPE": "PPE",
+    "FlareInspection": "Flare Inspection",
+    "IntruderDetection": "Intruder Detection"
+  },
+  "validation": {
+    "required-email": "E-mail jest wymagany",
+    "invalid-email": "E-mail jest niepoprawny",
+    "required-password": "Hasło jest wymagane",
+    "invalid-password": "Min. 8 znaków, w tym cyfry i wielkie litery",
+    "invalid-passwordRepeat": "Hasła nie są takie same",
+    "required-field": "Wymagane pole"
+  },
+  "feedback": {
+    "Stream not found": "Nie znaleziono streamu",
+    "Stream already exists": "Stream już istnieje",
+    "No VPA Box available": "Brak dostępnego VPA Box",
+    "License expired": "Licencja wygasła",
+    "User not exists!": "Użytkownik nie istnieje",
+    "User not authorized!": "Użytkownik nie jest zalogowany",
+    "Email already exists!": "Email już istnieje",
+    "User must change password": "Użytkownik musi zmienić hasło",
+    "Password requirements not met!": "Hasło jest zbyt słabe",
+    "Password could not be same!": "Nowe hasło nie może być takie samo jak poprzednie",
+    "Full authentication is required to access this resource": "Brak uprawnień",
+    "Email is not valid!": "Email jest nieprawidłowy",
+    "Bad credentials": "Nieprawidłowe dane uwierzytelniające",
+    "general-error": "Wystąpił błąd",
+    "add-stream-success": "Stream dodany pomyślnie",
+    "stream-delete-success": "Stream usunięty pomyślnie",
+    "stream-edit-success": "Stream zaktualizowany pomyślnie",
+    "add-user-success": "Użytkownik dodany pomyślnie",
+    "user-delete-success": "Użytkownik usunięty pomyślnie",
+    "user-edit-success": "Użytkownik zaktualizowany pomyślnie",
+    "reset-password-success": "Hasło zresetowane pomyślnie",
+    "settings-change-success": "Ustawienia zmienione pomyślnie",
+    "test-event-success": "Zdarzenia testowe wysłane pomyślnie",
+    "enable-analytics-error": "Nie udało się ustawić analityki dla streamu",
+    "add-zone-success": "Strefa dodana pomyślnie",
+    "edit-zone-success": "Strefa edytowana pomyślnie",
+    "delete-zone-success": "Strefa usunięta pomyślnie"
+  },
+  "settings": {
+    "alarming-settings": "Globalne ustawienia alarmowania",
+    "alarming": {
+      "video-padding-time": "Czas wypełnienia nagrania wideo (sekundy)",
+      "data-retention-time": "Czas retencji danych (dni):",
+      "video-padding-time-desc": "Czas przed i po alarmie uwzględniony w nagraniu wideo. Na przykład, jeśli jest ustawiony na 1 sekundę, całkowity czas nagrania wideo wyniesie 2 sekundy.",
+      "data-retention-time-desc": "Przez jaki czas powinny być przechowywane klatki i nagrania wideo. Jeżeli miejsce na dysku wyczerpie się wcześniej, najstarsze dane zostaną usunięte."
+    },
+    "zone-settings": "Ustawienia stref monitoringu",
+    "zones": {
+      "add": "Dodaj strefę",
+      "edit": "Edytuj strefę",
+      "zone-name": "Nazwa strefy",
+      "zone-description": "Opis strefy",
+      "delete-confirm": "Czy na pewno chcesz usunąć strefę <i>{{zoneName}}</i> ?",
+      "assigned-streams": "Strefa jest przypisana do streamów:"
+    }
+  },
+  "Streams": "Streamy",
+  "Users": "Użytkownicy",
+  "Video Wall": "Video Wall"
+}
